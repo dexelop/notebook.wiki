@@ -19,8 +19,13 @@ ex) 3.5.3 python 설치
 `pyenv uninstall 3.5.3`
 
 ### pyenv 로 virtualenv 만들기
-pip install virtualenv
-virtualenv 
+`pip install virtualenv`
+
+또는
+
+`brew install pyenv-virtualenv`
+
+
 `pyenv virtualenv <version> <가상환경 이름>`
 
 예시) pyenv virutalenv 3.6.1 dot
